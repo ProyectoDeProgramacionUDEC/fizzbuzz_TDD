@@ -32,5 +32,17 @@ void main() {
     test('should return "FizzBuzz" when given 15', () {
       expect(fizzBuzz.convert(15), 'FizzBuzz');
     });
+
+    test('should generate correct sequence for range 1-15', () {
+      final expected = [
+        '1', '2', 'Fizz', '4', 'Buzz',
+        'Fizz', '7', '8', 'Fizz', 'Buzz',
+        '11', 'Fizz', '13', '14', 'FizzBuzz','16',
+      ];
+
+      final result = fizzBuzz.generateSequence(1, 16);
+
+      expect(result, expected);
+    });
   });
 }
