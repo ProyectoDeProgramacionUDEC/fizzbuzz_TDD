@@ -7,14 +7,17 @@ class FizzBuzzScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final fizzBuzz = FizzBuzz();
-    final numbers = fizzBuzz.generateSequence(1, 5);
+    final numbers = fizzBuzz.generateSequence(1, 15);
 
     return Scaffold(
       appBar: AppBar(
         title: const Text('FizzBuzz TDD'),
       ),
-      body: Column(
-        children: numbers.map((num) => Text(num)).toList(),
+      body: ListView.builder(
+        itemCount: numbers.length,
+        itemBuilder: (context, index) {
+          return Text(numbers[index]);
+        },
       ),
     );
   }
