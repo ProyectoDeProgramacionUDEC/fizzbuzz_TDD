@@ -28,5 +28,9 @@ void main() {
     test('should return "Buzz" when given 5', () {
       expect(fizzBuzz.convert(5), 'Buzz');
     });
+
+    test('should return "FizzBuzz" when given 15', () {
+      expect(fizzBuzz.convert(15), 'FizzBuzz');
+    });
   });
 }
