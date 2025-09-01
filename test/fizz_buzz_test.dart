@@ -15,5 +15,9 @@ void main() {
       expect(result, '2');
     });
 
+    test('should return "Fizz" when given 3', () {
+      final fizzBuzz = FizzBuzz();
+      expect(fizzBuzz.convert(3), 'Fizz');
+    });
   });
 }
