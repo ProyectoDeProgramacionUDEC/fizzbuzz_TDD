@@ -19,7 +19,6 @@ class FizzBuzz {
     }
     return sequence;
   }
-
   bool _isDivisibleBy(int number, int divisor) {
     return number % divisor == 0;
   }
