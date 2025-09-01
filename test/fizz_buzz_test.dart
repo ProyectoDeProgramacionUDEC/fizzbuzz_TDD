@@ -4,14 +4,16 @@ import 'package:fizzbuzz_tdd/fizz_buzz.dart';
 void main() {
   group('FizzBuzz', () {
     test('should return "1" when given 1', () {
-      // Arrange
       final fizzBuzz = FizzBuzz();
-
-      // Act
       final result = fizzBuzz.convert(1);
-
-      // Assert
       expect(result, '1');
     });
+
+    test('should return "2" when given 2', () {
+      final fizzBuzz = FizzBuzz();
+      final result = fizzBuzz.convert(2);
+      expect(result, '2');
+    });
+
   });
 }
