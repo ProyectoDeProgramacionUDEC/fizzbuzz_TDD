@@ -12,6 +12,14 @@ class FizzBuzz {
     return number.toString();
   }
 
+  List<String> generateSequence(int start, int end) {
+    final List<String> sequence = [];
+    for (int i = start; i <= end; i++) {
+      sequence.add(convert(i));
+    }
+    return sequence;
+  }
+
   bool _isDivisibleBy(int number, int divisor) {
     return number % divisor == 0;
   }
