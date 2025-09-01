@@ -19,5 +19,10 @@ void main() {
       final fizzBuzz = FizzBuzz();
       expect(fizzBuzz.convert(3), 'Fizz');
     });
+
+    test('should return "Fizz" when given 6', () {
+      final fizzBuzz = FizzBuzz();
+      expect(fizzBuzz.convert(6), 'Fizz');
+    });
   });
 }
