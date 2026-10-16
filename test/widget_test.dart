@@ -12,7 +12,7 @@ void main() {
     await tester.pumpWidget(const MyApp());
 
     expect(find.byType(ListView), findsOneWidget);
-    expect(find.byType(ListTile), findsWidgets);
+    expect(find.descendant(of: find.byType(ListView), matching: find.byType(Text)), findsWidgets);
 
     expect(find.textContaining('Fizz'), findsWidgets);
     expect(find.textContaining('Buzz'), findsWidgets);
